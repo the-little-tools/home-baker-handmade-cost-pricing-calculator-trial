@@ -1,4 +1,4 @@
-# 烘焙及手作成本定價計算表（免費試用版）| Home Baker & Handmade Cost Pricing Calculator (Free Trial)
+# Bilingual Home Baker & Handmade Cost Pricing Calculator — Excel & Google Sheets Template | 雙語烘焙及手作成本定價計算表範本（免費試用版）
 
 繁體中文＋英文雙語 Excel / Google Sheets 模板，幫助家庭烘焙者及手作副業者計算每件材料、包裝與工時成本，並按目標毛利率計算參考售價。
 
